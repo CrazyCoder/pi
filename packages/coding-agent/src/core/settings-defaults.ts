@@ -52,6 +52,7 @@ export const SETTINGS_DEFAULTS = {
 	},
 	warnings: {
 		anthropicExtraUsage: true,
+		extensionHostDependencies: true,
 	},
 	notices: {
 		cacheMisses: false,
