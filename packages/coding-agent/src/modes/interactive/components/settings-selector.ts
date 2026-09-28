@@ -155,6 +155,11 @@ const WARNING_TOGGLES: readonly ToggleSetting<keyof WarningSettings>[] = [
 		label: "Anthropic extra usage",
 		description: "Warn when Anthropic subscription auth may use paid extra usage",
 	},
+	{
+		key: "extensionHostDependencies",
+		label: "Extension host dependencies",
+		description: "Warn when an extension package lists a Pi-provided package in dependencies",
+	},
 ];
 
 const NOTICE_TOGGLES: readonly ToggleSetting<keyof NoticeSettings>[] = [
